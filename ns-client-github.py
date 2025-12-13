@@ -5,4 +5,4 @@ def reverse_string(s: str) -> str:
   
 if __name__ == "__main__":
   s = "This is a Test Code"
-  print(f"the sorted string is:  {reverse_string(s)}")
+  print(f"the sorted string is now edited :  {reverse_string(s)}")
